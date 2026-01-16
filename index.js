@@ -17,7 +17,7 @@ app.use(bodyParser.json({ type: 'application/json' }));
 app.use('/', routes.makeRouter());
 
 app.listen(port, async () => {
-    console.log(`Application API Lifecycle 2.0 App listening on port ${port}`);
+    console.log(`API App listening on port ${port}`);
 });
 
 module.exports = { app };
